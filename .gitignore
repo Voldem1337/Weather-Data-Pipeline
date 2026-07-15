@@ -1,9 +1,30 @@
+# Environment
 .env
-duckdb/data/weather.duckdb
-dbt/weather_result.csv
-__pycache__/
 .venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# DuckDB
+duckdb/data/weather.duckdb
+
+# CSV
+dbt/weather_result.csv
+*.csv
+
+# dbt
 dbt/weather_dbt/target/
 dbt/weather_dbt/dbt_packages/
 dbt/weather_dbt/logs/
+
+# Airflow
 airflow/logs/
+
+# OS
+.DS_Store
+Thumbs.db
