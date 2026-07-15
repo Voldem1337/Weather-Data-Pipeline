@@ -1,0 +1,26 @@
+version: 2
+models:
+  - name: dim_city
+    columns:
+      - name: city_name
+        tests:
+          - not_null
+      - name: city_id
+        tests:
+          - not_null
+      - name: country_code
+        tests:
+          - not_null
+
+
+  - name: fct_weather_observations
+    columns:
+      - name: city_id
+        tests:
+          - not_null
+      - name: observed_at
+        tests:
+          - not_null
+      - name: temperature
+        tests:
+          - not_null

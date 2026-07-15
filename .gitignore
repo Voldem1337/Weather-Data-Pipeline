@@ -1,0 +1,9 @@
+.env
+duckdb/data/weather.duckdb
+dbt/weather_result.csv
+__pycache__/
+.venv/
+dbt/weather_dbt/target/
+dbt/weather_dbt/dbt_packages/
+dbt/weather_dbt/logs/
+airflow/logs/

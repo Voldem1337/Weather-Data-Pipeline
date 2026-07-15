@@ -1,0 +1,15 @@
+name: weather_dbt
+profile: weather_dbt
+
+model-paths:
+  - models
+
+on-run-start:
+  - INSTALL httpfs
+  - LOAD httpfs
+models:
+  weather_dbt:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
